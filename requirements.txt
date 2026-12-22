@@ -1,4 +1,4 @@
-docutils == 0.16
+docutils == 0.23.1
 sphinx == 2.2.0
 sphinx-rtd-theme == 0.5.2
 sphinx-copybutton == 0.2.6
